@@ -15,7 +15,7 @@
 
 | 편 | 제목 | 읽기 |
 |---|---|---|
-| 01 | 미국 IP 금융 150년, 담보에서 대체투자자산까지 | [읽기](https://sonovman.github.io/sonovman_blog/ip-finance/01/) |
+| 01 | 미국 IP 금융 150년, 담보에서 대체투자자산까지 | [읽기](https://sonovman.github.io/sonovman_blog/ip-finance/01/) · [English](https://sonovman.github.io/sonovman_blog/ip-finance/01/en/) |
 
 ### 우파와 청년의 불만을 건강한 정치로 연결하기
 
@@ -41,7 +41,7 @@ sonovman_blog/
 ├── .nojekyll             GitHub Pages가 파일을 그대로 보여 주게 하는 빈 파일
 ├── ip-finance/           「IP 금융, 권리에서 자산으로」 연재
 │   ├── index.html        연재 목차
-│   └── 01/index.html     1편 미국 IP 금융 150년
+│   └── 01/index.html     1편 미국 IP 금융 150년 (en/index.html 영문판)
 └── understanding-maga/   「우파와 청년」 연재
     ├── index.html        연재 목차 (먼저 읽기·1부·2부·3부)
     ├── 00/index.html     먼저 읽기 (배경·용어·생각의 지도)
