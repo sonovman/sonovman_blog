@@ -16,10 +16,10 @@
 | 편 | 제목 | 읽기 |
 |---|---|---|
 | 01 | 미국 IP 금융 150년, 담보에서 대체투자자산까지 | [읽기](https://sonovman.github.io/sonovman_blog/ip-finance/01/) · [English](https://sonovman.github.io/sonovman_blog/ip-finance/01/en/) |
-| 02 | 특허 수익화 금융의 뼈대, 누가 돈을 대고 누가 먼저 가져가나 | [읽기](https://sonovman.github.io/sonovman_blog/ip-finance/02/) |
-| 03 | 특허를 사는 다섯 가지 방법, 위험은 어디로 옮겨 갔나 | [읽기](https://sonovman.github.io/sonovman_blog/ip-finance/03/) |
-| 04 | 특허를 가진 회사, 파는 회사, 결정하는 회사 | [읽기](https://sonovman.github.io/sonovman_blog/ip-finance/04/) |
-| 05 | 묶고 나누고 지키기, 특허 투자가 확률 게임이 되지 않으려면 | [읽기](https://sonovman.github.io/sonovman_blog/ip-finance/05/) |
+| 02 | 특허 수익화 금융의 뼈대, 누가 돈을 대고 누가 먼저 가져가나 | [읽기](https://sonovman.github.io/sonovman_blog/ip-finance/02/) · [English](https://sonovman.github.io/sonovman_blog/ip-finance/02/en/) |
+| 03 | 특허를 사는 다섯 가지 방법, 위험은 어디로 옮겨 갔나 | [읽기](https://sonovman.github.io/sonovman_blog/ip-finance/03/) · [English](https://sonovman.github.io/sonovman_blog/ip-finance/03/en/) |
+| 04 | 특허를 가진 회사, 파는 회사, 결정하는 회사 | [읽기](https://sonovman.github.io/sonovman_blog/ip-finance/04/) · [English](https://sonovman.github.io/sonovman_blog/ip-finance/04/en/) |
+| 05 | 묶고 나누고 지키기, 특허 투자가 확률 게임이 되지 않으려면 | [읽기](https://sonovman.github.io/sonovman_blog/ip-finance/05/) · [English](https://sonovman.github.io/sonovman_blog/ip-finance/05/en/) |
 
 ### 우파와 청년의 불만을 건강한 정치로 연결하기
 
@@ -46,7 +46,7 @@ sonovman_blog/
 ├── ip-finance/           「IP 금융, 권리에서 자산으로」 연재
 │   ├── index.html        연재 목차
 │   ├── 01/index.html     1부 1편 미국 IP 금융 150년 (en/index.html 영문판)
-│   └── 02~05/index.html  2부 특허 수익화 금융의 구조와 위험(4편)
+│   └── 02~05/index.html  2부 특허 수익화 금융의 구조와 위험(4편, 각 en/index.html 영문판)
 └── understanding-maga/   「우파와 청년」 연재
     ├── index.html        연재 목차 (먼저 읽기·1부·2부·3부)
     ├── 00/index.html     먼저 읽기 (배경·용어·생각의 지도)
